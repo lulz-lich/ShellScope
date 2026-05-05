@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shellscope"
+version = "0.1.0"
+description = "Local operator workflow tracker for clean evidence timelines."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ShellScope Maintainers" }
+]
+keywords = ["documentation", "timeline", "pentest", "red-team", "evidence", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Utilities",
+  "Typing :: Typed"
+]
+dependencies = [
+  "pydantic>=2.6",
+  "rich>=13.7",
+  "typer>=0.12"
+]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2",
+  "pytest>=8.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/lulz-lich/ShellScope"
+Issues = "https://github.com/lulz-lich/ShellScope/issues"
+Changelog = "https://github.com/lulz-lich/ShellScope/blob/main/CHANGELOG.md"
+
+[project.scripts]
+shellscope = "shellscope.cli.app:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

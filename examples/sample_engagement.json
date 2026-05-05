@@ -1,0 +1,43 @@
+{
+  "name": "Sample Authorized Engagement",
+  "created_at": "2024-05-01T12:00:00Z",
+  "entries": [
+    {
+      "id": "sample-001",
+      "kind": "note",
+      "timestamp": "2024-05-01T12:00:00Z",
+      "content": "Kickoff complete. Scope, authorization window, and reporting expectations confirmed.",
+      "command": null,
+      "target": "example.internal",
+      "phase": "planning",
+      "severity": "info",
+      "tags": ["authorization", "scope"],
+      "source": null
+    },
+    {
+      "id": "sample-002",
+      "kind": "command",
+      "timestamp": "2024-05-01T12:03:00Z",
+      "content": "curl -I https://example.internal/health",
+      "command": "curl -I https://example.internal/health",
+      "target": "example.internal",
+      "phase": "validation",
+      "severity": "info",
+      "tags": ["health-check"],
+      "source": "examples/sample_history.txt"
+    },
+    {
+      "id": "sample-003",
+      "kind": "command_output",
+      "timestamp": "2024-05-01T12:03:10Z",
+      "content": "HTTP/1.1 200 OK\ncontent-type: text/plain\nx-request-id: demo-request\n\nhealthy",
+      "command": "curl health check",
+      "target": "example.internal",
+      "phase": "validation",
+      "severity": "low",
+      "tags": ["evidence"],
+      "source": null
+    }
+  ]
+}
+

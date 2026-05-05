@@ -1,0 +1,7 @@
+#1714564800
+whoami
+#1714564860
+hostname
+2024-05-01T12:03:00Z curl -I https://example.internal/health
+  42 cat /etc/hosts
+
